@@ -26,6 +26,13 @@ cmsRun cmsDriver.py step3  --conditions auto:phase2_realistic -n 10 --era Phase2
 
 ```
 
+In root, a calls like the following to get rechit info
+```c++
+t9 = new TChain("trackingNtuple/tree");
+t9->Draw("sqrt(ph2_x**2+ph2_y**2):ph2_z", "ph2_subdet==5&&ph2_layer==6");
+```
+Will give something like the following from layers 1 to 6: [[images/rechit_rz_D35.png]]
+
 ## Fireworks notes
 For display of correct geometry, go to the release that was used to generate the data files and make a reco geometry dump.
 - For CMSSW_10_4_X we use D35 geometry
