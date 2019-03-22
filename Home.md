@@ -1,6 +1,14 @@
 Welcome to the sdlTracking wiki!
 
 ## Standalone setup
+
+## Reference data
+Files on hadoop:
+- 10-muon gun "MTD TDR" geometry
+    - EDM inputs and reco files ```/store/user/slava77/CMSSW_10_4_0_patch1-orig/27411.0_TenMuExtendedE_0_200/```
+    - tracking ntuple ```/store/user/slava77/CMSSW_10_4_0_patch1-tkNtuple/pass-e072c1a/27411.0_TenMuExtendedE_0_200/```
+
+
 ### Making input data
 #### CMSSW_10_4_X from scratch to trackingNtuple
 We begin with the latest Phase-2 TDR variant, used for MTD TDR. The detector setup is "D35".
