@@ -1,4 +1,7 @@
 Welcome to the sdlTracking wiki!
+***
+[TOC]
+***
 
 # Standalone setup
 ## Making input data
