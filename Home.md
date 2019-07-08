@@ -14,7 +14,7 @@ Files on hadoop:
 We begin with the latest Phase-2 TDR variant, used for MTD TDR. The detector setup is "D35".
 A 10-muon gun sample can be made with 
 ```
-runTheMatrix.py 27411.0 -w upgrade --command=" -n 10000 "
+runTheMatrix.py -l 27411.0 -w upgrade --command=" -n 10000 "
 #add -t N to run in N threads
 #add --dryRun or run with -j 0 first to edit the commands
 #we really only need up to step2 (DIGI)
